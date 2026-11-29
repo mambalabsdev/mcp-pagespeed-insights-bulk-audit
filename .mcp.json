@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-pagespeed-insights-bulk-audit": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-pagespeed-insights-bulk-audit"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}

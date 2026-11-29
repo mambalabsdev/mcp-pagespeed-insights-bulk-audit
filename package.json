@@ -1,0 +1,51 @@
+{
+  "name": "@mambalabsdev/mcp-pagespeed-insights-bulk-audit",
+  "version": "1.0.0",
+  "description": "MCP server for PageSpeed Insights Bulk Audit. Bulk Lighthouse scores and Core Web Vitals on your own Google API key. Runs on Apify. Clay-ready output.",
+  "type": "module",
+  "bin": {
+    "mcp-pagespeed-insights-bulk-audit": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "pagespeed insights",
+    "lighthouse",
+    "core web vitals",
+    "site speed",
+    "seo audit",
+    "bulk pagespeed",
+    "apify",
+    "clay"
+  ],
+  "author": "Mamba Labs <labs@mambamindsetgrowth.com>",
+  "license": "MIT",
+  "homepage": "https://apify.com/mambalabs/pagespeed-insights-bulk-audit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mambalabsdev/mcp-pagespeed-insights-bulk-audit"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "typescript": "5.9.3"
+  },
+  "mcpName": "com.mambabuilt/mcp-pagespeed-insights-bulk-audit"
+}
