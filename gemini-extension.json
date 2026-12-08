@@ -1,0 +1,25 @@
+{
+  "name": "mcp-pagespeed-insights-bulk-audit",
+  "version": "1.0.3",
+  "description": "MCP server for PageSpeed Insights Bulk Audit. Bulk Lighthouse scores and Core Web Vitals on your own Google API key. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-pagespeed-insights-bulk-audit": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-pagespeed-insights-bulk-audit"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
