@@ -1,0 +1,48 @@
+{
+  "name": "mamba-pagespeed-insights-bulk-audit",
+  "displayName": "PageSpeed Insights Bulk Audit",
+  "version": "1.0.3",
+  "description": "MCP server for PageSpeed Insights Bulk Audit. Bulk Lighthouse scores and Core Web Vitals on your own Google API key. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/pagespeed-insights-bulk-audit",
+  "repository": "https://github.com/mambalabsdev/mcp-pagespeed-insights-bulk-audit",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "pagespeed insights",
+    "lighthouse",
+    "core web vitals",
+    "site speed",
+    "seo audit",
+    "bulk pagespeed"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/pagespeed-insights-bulk-audit",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-pagespeed-insights-bulk-audit/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-pagespeed-insights-bulk-audit": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-pagespeed-insights-bulk-audit@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

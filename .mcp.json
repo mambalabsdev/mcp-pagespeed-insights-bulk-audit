@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-pagespeed-insights-bulk-audit"
+        "@mambalabsdev/mcp-pagespeed-insights-bulk-audit@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
