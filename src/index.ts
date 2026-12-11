@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Bulk PageSpeed Insights audits on your own Google API key",
     description:
-      "Give URLs and your own free Google API key with the PageSpeed Insights API enabled. Returns one row per URL and device (mobile, desktop, or both): Lighthouse performance, accessibility, best practices, and SEO scores; lab LCP, FCP, TBT, CLS, Speed Index, and server response; Chrome UX Report field LCP, INP, CLS, FCP, and TTFB with a Core Web Vitals pass or fail; and the top 5 opportunities by time saved. Pay per event on Apify: 0.009 USD per audit row.",
+      "Give URLs and your own free Google API key with the PageSpeed Insights API enabled. Returns one row per URL and device (mobile, desktop, or both): Lighthouse performance, accessibility, best practices, and SEO scores; lab LCP, FCP, TBT, CLS, Speed Index, and server response; Chrome UX Report field LCP, INP, CLS, FCP, and TTFB with a Core Web Vitals pass or fail; and the top 5 opportunities by time saved. Pay per event on Apify: 0.009 USD per audit row. Each row also carries lcp_status, inp_status, cls_status (good, needs_improvement, poor), cwv_pass, and cwv_failing on Google thresholds.",
     annotations: {
       title: "Bulk PageSpeed Insights audits on your own Google API key",
       readOnlyHint: true,
