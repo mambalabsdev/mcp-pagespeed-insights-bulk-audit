@@ -1,6 +1,6 @@
 {
   "name": "mcp-pagespeed-insights-bulk-audit",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for PageSpeed Insights Bulk Audit. Bulk Lighthouse scores and Core Web Vitals on your own Google API key. Runs on Apify. Clay-ready output.",
   "mcpServers": {
     "mcp-pagespeed-insights-bulk-audit": {
